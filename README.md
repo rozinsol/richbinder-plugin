@@ -1,5 +1,7 @@
 # RichBinder plugin for Claude
 
+**[Get RichBinder from the Microsoft Store](https://apps.microsoft.com/detail/9ndj4bjf44wg?cid=rb-en-github-plugin)** (Windows 10 / 11)
+
 Website: [richbinder.com](https://richbinder.com/en/) · [Features](https://richbinder.com/en/features/)
 
 Search and read the documents you keep in RichBinder, the document binder app for Windows, from Claude. Claude can find a topic in your binders, read the matching passages, and quote them.
