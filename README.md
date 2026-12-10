@@ -28,7 +28,7 @@ The plugin itself contains configuration and documentation only. It has no execu
 
 - `.claude-plugin/plugin.json` describes the plugin.
 - `.mcp.json` tells Claude to start one program: `rbctl.exe mcp`.
-- `skills/search-binder/SKILL.md` tells Claude the order in which to use the RichBinder tools.
+- `skills/` holds one folder per task, each with a `SKILL.md` that tells Claude the order in which to use the RichBinder tools: `search-binder` (find and quote), `read-binder` (read a document or open it in the app), `check-decision` (find records related to a decision) and `manage-binder` (create, edit or remove documents and binders, only when you ask and only after you allow it in the app).
 
 ## What it runs
 
