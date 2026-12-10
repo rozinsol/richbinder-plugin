@@ -4,7 +4,7 @@
 
 Website: [richbinder.com](https://richbinder.com/en/) · [Features](https://richbinder.com/en/features/)
 
-Search and read the documents you keep in RichBinder, the document binder app for Windows, from Claude. Claude can find a topic in your binders, read the matching passages, and quote them.
+RichBinder is a document management, knowledge management and intelligent unified search solution that runs on your PC. With this plugin, Claude can search the documents you keep in RichBinder, find a topic in your binders, read the matching passages, and quote them.
 
 ## Before you install
 
