@@ -16,11 +16,11 @@ What each tool does:
 
 | The user asks to | Tool | Notes |
 | --- | --- | --- |
-| Save a new text document | `files_create` | Pass the binder, a relative path and the text. It never overwrites an existing file. The person can undo it in the app. |
+| Save a new text document | `files_create` | Works only in a binder where the person allowed creating documents. Pass the binder, a relative path and the text (text formats only, up to 1 MB). It never overwrites an existing file. The app may ask the person first, and the person can undo it in the app. |
 | Change a text document | `files_edit` | `search` or `fetch` it first and pass its `id` and `stamp`. If the document changed since then, nothing is written: fetch it again and redo. The app keeps the original. |
 | Remove documents | `files_trash` | Moves them to the Windows Recycle Bin. If a file cannot go there, the person is asked in the app. |
 | Add a folder as a binder | `binders_add` | The new binder is not readable by this connection until the person allows it in the app. |
-| Remove a binder from the list | `binders_remove` | Removes it from the list only. No files are deleted. |
+| Remove a binder from the list | `binders_remove` | Removes it from the list only. No files are deleted. To show the user what would change first, call it with `dry_run=true`; that asks no one and changes nothing. |
 
 Before calling a tool, tell the user in one line what you are about to change. After the call, tell them what happened, including when nothing changed.
 
