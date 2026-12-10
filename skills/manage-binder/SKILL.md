@@ -1,16 +1,17 @@
 ---
 name: manage-binder
-description: Create, edit or remove documents and binders in RichBinder, only when the user asks for that change. Every change is allowed or refused by a person in the RichBinder app. Use when the user explicitly asks to save a new text document, change a text document, move documents to the Recycle Bin, or add or remove a binder.
+description: Create, edit or remove documents and binders in RichBinder, only when the user asks for that change. A person controls these changes in the RichBinder app. Use when the user explicitly asks to save a new text document, change a text document, move documents to the Recycle Bin, or add or remove a binder.
 ---
 
 # Manage RichBinder documents and binders
 
 Call these tools only when the user asks for that change. Never call them on your own judgment, and never to tidy up, clean up or fix something the user did not ask about.
 
-A person decides every change in the RichBinder app:
+A person controls these changes in the RichBinder app:
 
 - Each tool works only on a connection where the person turned that permission on in the app. Otherwise the app refuses the call. Tell the user the refusal and that they can change it in the RichBinder app.
 - When the app asks the person, nothing changes unless they allow it there within two minutes. If they do not, tell the user that nothing was changed.
+- If the person chose to always allow a kind of change for this connection, or when files go to the Recycle Bin, the app may make the change without asking each time.
 
 What each tool does:
 
